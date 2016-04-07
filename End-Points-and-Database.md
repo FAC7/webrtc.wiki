@@ -106,12 +106,10 @@ date: 01/01/1980
 }
 ```
 ***
-Route: /setNote, method 'POST'
+Route: /setNote, method 'POST' Username is of mentee
 ```javascript
-{
-note : "string",
-menteeName: name,
-date: 01/01/1980
-}
+MenteeNotes: {username: { notes: [{ date: num
+                                    content: string}]
+}}
 ```
 
