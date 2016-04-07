@@ -39,7 +39,29 @@ MenteeNotes: { username: {notes: [{date: num,
 ```
 ***
 
-Route: /auth/signup/mentor, method 'POST'
+Route: /auth/signup/mentor, method 'GET'
+```javascript 
+ {
+isLoginSuccessful: true,
+isSignedUp: false,
+isMentor: true
+}
+
+```
+
+***
+Route: /auth/signup/mentee, method 'GET'
+```javascript 
+{
+isLoginSuccessful: true,
+isSignedUp: false,
+isMentor: false
+}
+ 
+```
+***
+
+Route: /mentorsignup, method 'POST'
 ```javascript 
  Mentors: { username: { 
     apiId: 'mentor-1',
@@ -60,9 +82,11 @@ Route: /auth/signup/mentor, method 'POST'
 ```
 
 ***
-Route: /auth/signup/mentee, method 'POST'
-```javascript 
- Mentees: { username: { 
+
+Route: /menteesignup, method: POST
+
+```
+Mentees: { username: { 
     apiId: string,
     apiPassword: string,
     age: num,
@@ -71,9 +95,7 @@ Route: /auth/signup/mentee, method 'POST'
     gender: string,
     aboutme: string }
 }
-
 ```
-***
 
 Route: /setFeedback, method 'POST'
 ```javascript
