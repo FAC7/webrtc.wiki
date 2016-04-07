@@ -1,6 +1,6 @@
 This component is a generic note taking component which requires the options below and will send them to the server. 
 
-``
+``javascript
 var options = {
  noteType: this.props.noteType
  note: 'string',
