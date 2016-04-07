@@ -4,8 +4,8 @@ This component is a generic note taking component which requires the options bel
 var options = {
  noteType: this.props.noteType
  note: 'string',
- menteeName: this.props.menteeName,
- mentorName: this.props.mentorName,
+ menteeName: this.props.menteeUsername,
+ mentorName: this.props.mentorusername,
  date: 'dateString'
 }
 
