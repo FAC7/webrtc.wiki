@@ -3,7 +3,7 @@ We will send the data back in this form
 ```javascript
 [
   {
-    mentorUsername {...},
+    mentorUsername: Sam,
     picture: 'http://image.jpg',
     age: 105,
     gender: 'male',
