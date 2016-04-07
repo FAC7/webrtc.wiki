@@ -14,7 +14,7 @@ We will send the data back in this form
 ]
 ```
 ***
-Route: /mentorSignUp, method 'GET'
+Route: /mentorSignUp, method 'POST'
 ```javascript 
  {
  mentorUsername: 'SuperJackie',
