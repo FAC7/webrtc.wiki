@@ -8,4 +8,4 @@ Required Information for the Profile Page component which needs to come from a r
 username, gender, age, profession, topics, aboutme  
 
 
-do we want a request chat button? 
+do we want a request chat button? - will need a url to initiate chat.  
