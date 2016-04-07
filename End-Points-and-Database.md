@@ -1,5 +1,6 @@
+The following data formats will be used at the given endpoints. Note that the username is the Twitter handle you provide.
+
 Route: /auth/login/mentee, method 'GET'        
-We will send the data back in this form. Note that the username is the Twitter handle you provide.
 ```javascript
 Mentors: { username: { 
     apiId: string,
@@ -13,6 +14,31 @@ Mentors: { username: {
 }
 ```
 ***
+
+Route: /auth/login/mentor, method 'GET'        
+```javascript
+Mentors: { username: { 
+    apiId: string,
+    age: num,
+    firstName: string,
+    lastName: string,
+    gender: string,
+    profession: string,
+    topics: [strings],
+    aboutme: string,
+    feedback: [{date: num,
+                mentee: string,
+                content: string}],
+    timeSpentMentoring: num,
+    previousMentees: [strings] }
+}
+
+MenteeNotes: { username: {notes: [{date: num,
+                                   content: string}],...}
+}
+```
+***
+
 Route: /auth/signup/mentor, method 'POST'
 ```javascript 
  Mentors: { username: { 
@@ -28,7 +54,7 @@ Route: /auth/signup/mentor, method 'POST'
     feedback: [{date: num,
                 mentee: string,
                 content: string}],
-    timeSpentMentoring: num }, ...
+    timeSpentMentoring: num }
 }
 
 ```
@@ -43,24 +69,9 @@ Route: /auth/signup/mentee, method 'POST'
     firstName: string,
     lastName: string,
     gender: string,
-    aboutme: string }, ...
+    aboutme: string }
 }
 
-```
-***
-
-Route: /mentorProfile, method 'GET'
-```javascript
-{
-    Username: name,
-    age: 105,
-    gender: 'male',
-    specialities: ['depression', 'anorexia'],
-    background: 'student of psychology',
-    status: boolean,
-    feedbacks: [...],
-    notes: [...]
-}
 ```
 ***
 
