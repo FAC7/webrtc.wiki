@@ -1,30 +1,50 @@
-Route: /getAvailableMentors, method 'GET'        
-We will send the data back in this form
+Route: /auth/login/mentee, method 'GET'        
+We will send the data back in this form. Note that the username is the Twitter handle you provide.
 ```javascript
-[
-  {
-    mentorUsername: Sam,
-    picture: 'http://image.jpg',
-    age: 105,
-    gender: 'male',
-    specialities: ['depression', 'anorexia'],
-    background: 'student of psychology',
-    status: boolean
-  }, ...
-]
+Mentors: { username: { 
+    apiId: string,
+    age: num,
+    firstName: string,
+    lastName: string,
+    gender: string,
+    profession: string,
+    topics: [strings],
+    aboutme: string }, ...
+}
 ```
 ***
-Route: /mentorSignUp, method 'POST'
+Route: /auth/signup/mentor, method 'POST'
 ```javascript 
- {
- mentorUsername: 'SuperJackie',
- name: 'Jackie',
- age: 105,
- gender: 'male',
- specialities: ['depression', 'anorexia'],
- background: 'student of psychology',
- status: boolean
- }
+ Mentors: { username: { 
+    apiId: 'mentor-1',
+    apiPassword: 'mentor1234',
+    age: num,
+    firstName: string,
+    lastName: string,
+    gender: string,
+    profession: string,
+    topics: [strings],
+    aboutme: string,
+    feedback: [{date: num,
+                mentee: string,
+                content: string}],
+    timeSpentMentoring: num }, ...
+}
+
+```
+
+***
+Route: /auth/signup/mentee, method 'POST'
+```javascript 
+ Mentees: { username: { 
+    apiId: string,
+    apiPassword: string,
+    age: num,
+    firstName: string,
+    lastName: string,
+    gender: string,
+    aboutme: string }, ...
+}
 
 ```
 ***
