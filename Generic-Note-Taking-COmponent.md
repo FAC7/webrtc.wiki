@@ -13,7 +13,6 @@ var options = {
  date: 'dateString'
 }
 
-// the types of notes will be 'feedbackForm', 'menteeNotes', 'preChatUpdate'
 
 ```
 
