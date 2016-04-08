@@ -1,8 +1,9 @@
 The following data formats will be used at the given endpoints. Note that the username is the Twitter handle you provide.
 
-Route: /auth/login/mentee, method 'GET'        
+Route: /auth/login/mentee, method 'GET'  
+In the GetAllMentors.js file      
 ```javascript
-Mentors: { username: { 
+Mentors: [{ username: Jqckem, 
     apiId: string,
     age: num,
     firstName: string,
@@ -15,7 +16,8 @@ Mentors: { username: {
 ```
 ***
 
-Route: /auth/login/mentor, method 'GET'        
+Route: /auth/login/mentor, method 'GET'
+In the MentorLogin.js file
 ```javascript
 Mentors: { username: { 
     apiId: string,
@@ -59,33 +61,12 @@ isMentor: false
 }
  
 ```
-***
-
-Route: /mentorsignup, method 'POST'
-```javascript 
- Mentors: { username: { 
-    apiId: 'mentor-1',
-    apiPassword: 'mentor1234',
-    age: num,
-    firstName: string,
-    lastName: string,
-    gender: string,
-    profession: string,
-    topics: [strings],
-    aboutme: string,
-    feedback: [{date: num,
-                mentee: string,
-                content: string}],
-    timeSpentMentoring: num }
-}
-
-```
 
 ***
 
 Route: /menteesignup, method: POST
 
-```
+```javascript
 Mentees: { username: { 
     apiId: string,
     apiPassword: string,
@@ -98,6 +79,7 @@ Mentees: { username: {
 ```
 
 Route: /setFeedback, method 'POST'
+
 ```javascript
 {
 feedback : "string",
