@@ -8,7 +8,7 @@
 
 * IPCortex generously offered to help us with their api 
 * Anna Freud centre (a centre devoted to mental heath in young people) were interested in these technologies. 
-* They wanted to build a browser based mentoring application, to put a mentor in touch with a mentee and vice versor.
+* They wanted to build a browser based mentoring application, to put a mentor in touch with a mentee and vice versa.
 
 
 FOUNDERS AND CODERS
