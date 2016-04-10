@@ -8,11 +8,11 @@
 
 * IPCortex generously offered to help us with their api 
 * Anna Freud centre (a centre devoted to mental heath in young people) were interested in these technologies. 
-* They wanted to build a browser based mentoring application, to put a mentor in touch with a mentee. 
+* They wanted to build a browser based mentoring application, to put a mentor in touch with a mentee and vice versor.
 
 ## The aim of this hack 
 
-* Create a basic mock up implenenting the video chat and notetaking and feedback capabilities. 
+* Create a proof of concept, implementing the video chat, note taking and feedback capabilities. 
 * making it secure on https:// 
 
 ## User Flows
@@ -26,8 +26,7 @@ sign up as mentee -> see list of mentors online -> write how you feel -> call a 
 
 ## Summary of everything 
 
-This hack merely touches on the numerous possibilities that WebRTC has in mental health. 
-
+This hack merely touches on the numerous possibilities WebRTC provides health care and in particularly youth mental health. 
 
 ## Quick discussion of technologies 
 
