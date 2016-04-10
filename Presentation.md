@@ -17,8 +17,9 @@ FOUNDERS AND CODERS
 
 ## The aim of this hack 
 
-* Create a proof of concept, implementing the video chat, note taking and feedback capabilities. 
-* making it secure on https:// 
+* Create a proof of concept, implementing the video chat, note taking and feedback capabilities.
+* Explore WebRTC technologies
+* making it secure on https://
 
 ## User Flows
 
