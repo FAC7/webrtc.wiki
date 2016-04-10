@@ -1,5 +1,5 @@
 # Structure 
-ROB AND DAN
+### ROB AND DAN
 ## Who we are:
 
 * We are founders and coders spiel... 
@@ -13,7 +13,7 @@ ROB AND DAN
 
 FOUNDERS AND CODERS
 
-OWEN 
+### OWEN 
 
 ## The aim of this hack 
 
@@ -22,7 +22,7 @@ OWEN
 
 ## User Flows
 
-ANDREW 
+### ANDREW 
 
 ### Mentor
 
