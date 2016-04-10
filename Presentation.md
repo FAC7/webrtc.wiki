@@ -31,7 +31,9 @@ This hack merely touches on the numerous possibilities that WebRTC has in mental
 
 ## Quick discussion of technologies 
 
-* 
+* telestack 
+* webrtc
+* react
 
 
 
